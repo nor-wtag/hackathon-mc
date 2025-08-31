@@ -1,0 +1,6 @@
+AISHA RAHMAN
+Email: aisha@example.com
+Experience: 3+ years backend.
+Skills: Python, FastAPI, PostgreSQL, Docker, CI/CD.
+I led a migration from MySQL to Postgres using partitioning and connection pooling.
+Projects: Inventory API on FastAPI; Containerized with Docker Compose.

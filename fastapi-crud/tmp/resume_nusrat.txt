@@ -1,0 +1,5 @@
+NUSRAT JAHAN
+Email: nusrat@example.com
+Experience: 5+ years.
+Skills: Python, Django, AWS, Docker, Postgres.
+Led data pipeline optimization; reduced query time by 60%.

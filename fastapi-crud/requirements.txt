@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+pydantic>=2
+email-validator>=2
+passlib[bcrypt]
+python-multipart
+python-dotenv
+python-jose[cryptography]
+numpy==2.0.1
+scikit-learn
+requests
+openai==1.46.0
+httpx==0.27.2
+# - httpcore==0.18.0
+

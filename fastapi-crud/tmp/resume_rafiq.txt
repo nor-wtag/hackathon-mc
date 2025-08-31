@@ -1,0 +1,5 @@
+RAFIQ HASAN
+Email: rafiq@example.com
+Experience: 1 year.
+Skills: Java, Spring, React. Some Python scripts.
+Built a small FastAPI prototype; no Docker yet.
